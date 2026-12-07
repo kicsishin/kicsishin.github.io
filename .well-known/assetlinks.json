@@ -1,0 +1,15 @@
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.kicsishin.twa",
+      "sha256_cert_fingerprints": [
+        "0F:B7:83:A4:96:AC:E3:D4:F7:4A:9E:89:7B:2A:76:2D:AC:49:A5:B8:AC:0F:26:38:60:38:B6:F0:96:53:94:7A"
+      ]
+    }
+  }
+]
